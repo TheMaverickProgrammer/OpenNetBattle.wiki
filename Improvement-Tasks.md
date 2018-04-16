@@ -19,7 +19,7 @@ Animation *AnimationFactory::Get(AnimationType _type) {
 
 // Later in Mett state
 MettaurSwingAxe::Init(Mettaur* met) {
-   met->SetSprite(AnimationFactory::Get(AnimationType::METT_ATTACK));
+   met->SetAnimation(AnimationFactory::Get(AnimationType::METT_ATTACK));
 }
 ```
 
