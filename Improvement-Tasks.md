@@ -66,9 +66,12 @@ class MettaurSwingAxe : public EntityState {
        if(met->AnimationFrameIndex() == 5) {
          Spell* attack = new Wave(DirectionType::LEFT);
          met->GetField()->Add(attack);
-       } else {
+       } 
+      } else {
          met->SetState(new MettaurIdleState());
       }
+   
+      EntityState::Update(met); // Let defaults update met animation tick and other general entity behaviors...
     }
 
     // Mettaur::Hit(int damage) { this->state->Hit(this, damage); } <- could make this a virtual void and handle default damage logic
@@ -77,7 +80,10 @@ class MettaurSwingAxe : public EntityState {
       if(met->AnimationFrameIndex() == 4) {
         met->TakeDamage(damage*2);
         met->Stun(2); // in seconds
+        return;
       }
+
+      EntityState::Hit(met, damage); // Let the default ops take normal damage
     }
 }
 ```
