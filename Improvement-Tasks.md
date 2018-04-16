@@ -5,7 +5,7 @@ Here are the tasks that need to be done in order to improve the engine.
 
 Simple put, what we're really doing in the animation delay timers is 'waiting' for the next state. As seen in the video, changing animation speed breaks this system and we lose control over how to best describe new AI. By creating a class that accepts the entity as input we restrict the AI to one state context at a time. 
 
-`
+```
 // Move up and down until you are in the same row as the target (player). Then swing axe.
 class MettaurMoveToTarget : public EntityState {
    private:
@@ -57,6 +57,6 @@ class MettaurSwingAxe : public EntityState {
       }
     }
 }
-`
+```
 
 As made in the comment above Hit(), a lot of default logic can be handled in the EntityState base class and make one call to parent for things that always happen the same way like being deleted. 
