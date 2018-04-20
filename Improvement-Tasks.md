@@ -98,3 +98,6 @@ At this time components are both used as misc. drawables and internal for UI. Bo
 
 * Entity monitoring -> Fire event when a particular entity is deleted. Minimizes dynamic casting in task #3 by decoupling the player from the Mettaur class complete
 * Movement component -> Have various `FloatMove`, `FireMove`, `BasicMove` components that handle things like movement but also do extra stuff to their owner like take damage when walking on magma unless you have the `FireMove` component. 
+
+### 5) Debug Tools 
+One of the goals is to port to mobile devices. Because resources are low, mobile requires smart memory management and smarter drawing calls. As of now there's no immediate way to see FPS. This is one addition we can add. We can also keep track of cycles between AI, Engine, Resource Loading, and Drawing to understand where our engine bottlenecks.
