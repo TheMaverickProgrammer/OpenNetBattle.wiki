@@ -2,8 +2,8 @@
 Latest changes to the animation system has slowed the game down drastically. I'm not familiar with thor. Best look at latest Thor docs and find out where the choke is.
 
 See my original references:
-[Ref 1](https://github.com/Bromeon/Thor/blob/master/examples/Animations.cpp)
-[Ref 2](http://www.bromeon.ch/libraries/thor/documentation/v2.1/classthor_1_1_animator.html)
+* [Ref 1](https://github.com/Bromeon/Thor/blob/master/examples/Animations.cpp)
+* [Ref 2](http://www.bromeon.ch/libraries/thor/documentation/v2.1/classthor_1_1_animator.html)
 
 
 ### 2) Shaders & Low FPS
