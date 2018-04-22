@@ -24,6 +24,8 @@ MettaurSwingAxe::Init(Mettaur* met) {
 ```
 
 ### 2) Swap out delay timers and if-then conditions for a State Machine
+#### See branch: [sfml-thor-upgrade](https://github.com/TheMaverickProgrammer/battlenetwork/tree/sfml-thor-upgrade) for a working implementation. This is not final.
+
 [See this article](http://gameprogrammingpatterns.com/state.html) on object-oriented State Machines in C++.
 
 Simple put, what we're really doing in the animation delay timers is 'waiting' for the next state. As seen in the video, changing animation speed breaks this system and we lose control over how to best describe new AI. By creating a class that accepts the entity as input we restrict the AI to one state context at a time. 
