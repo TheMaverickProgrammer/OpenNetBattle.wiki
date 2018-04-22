@@ -1,4 +1,6 @@
-### 1) [Low FPS](https://github.com/TheMaverickProgrammer/battlenetwork/tree/sfml-thor-upgrade) 
+### 1) Low FPS
+#### See branch: [sfml-thor-upgrade](https://github.com/TheMaverickProgrammer/battlenetwork/tree/sfml-thor-upgrade)
+
 Latest changes to the animation system has slowed the game down drastically. I'm not familiar with thor. Best look at latest Thor docs and find out where the choke is.
 
 See my original references:
