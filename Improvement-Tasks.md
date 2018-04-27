@@ -42,4 +42,6 @@ In some dev branches we have timers to see loading times and now include FPS in 
 
 ### 5) Refactor Drawable/DrawableLayers into Scene and SceneNodes
 
+See [the official SFML docs](https://www.sfml-dev.org/tutorials/2.4/graphics-transform.php#object-hierarchies-scene-graph) on how to properly represent the SceneNode class.
+
 As of now DrawableLayers are just containers of drawables. We need to be able to render a complete scene on top of another and register scenes with their parent scene node (SceneRoot). I battle the chip UI could be one scene. The battle itself another. In the game when the player enters chip select, the camera in the battle scene moves down slightly. This is impossible to do with the current pipeline.
