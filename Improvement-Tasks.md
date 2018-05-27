@@ -3,7 +3,7 @@ Here are the tasks that need to be done in order to improve the engine.
 ### 1) Graphics!
 Maverick can code like no tomorrow. What we could really use are extra hands making animations. Luckily Maverick made a tool to make animations stupid easy. Where to start? Add new enemies. Reach out to Maverick for the animation tool. It is cross-platform so you don't need to worry about your OS.
 
-![animation editor preview](https://www.dropbox.com/s/9sqcvg5k5um7qvo/editor1.png?dl=0)
+![animation editor preview](https://photos-3.dropbox.com/t/2/AAC1pfB5VQjWeFJ4FBDH6mkQlJhAiE4fVy0UnWzVEpbGrA/12/1333628/png/32x32/3/1527415200/0/2/editor1.png/EOWhkAEY9-T74AQgBygH/UMW-PEJLcR99VDnXdubeFSlOkvJDm08Rbzry_ScYwqo?dl=0&preserve_transparency=1&size=1280x960&size_mode=3)
 
 ### 2) Refactor loading animations
 Right now we have a TextureResourceManager who loads all the textures but its somehow an entity's sole responsibility to load and configure animation. Would make sense to have some sort of factory to hand the task to and receive a pointer to some animation. E.g.
