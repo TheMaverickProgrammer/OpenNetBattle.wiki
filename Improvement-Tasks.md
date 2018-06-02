@@ -5,7 +5,17 @@ Maverick can code like no tomorrow. What we could really use are extra hands mak
 
 ![animation editor preview](https://photos-3.dropbox.com/t/2/AAC1pfB5VQjWeFJ4FBDH6mkQlJhAiE4fVy0UnWzVEpbGrA/12/1333628/png/32x32/3/1527415200/0/2/editor1.png/EOWhkAEY9-T74AQgBygH/UMW-PEJLcR99VDnXdubeFSlOkvJDm08Rbzry_ScYwqo?dl=0&preserve_transparency=1&size=1280x960&size_mode=3)
 
-### 2) Refactor loading animations
+### 2) Controller Support
+I used a Hard Candy X-Box Controller to debug the gamepad support. I found a problem with SFML mapping the wrong buttons. I checked by vendor id and product id. You can see that code in [bnChronoxConfigReader.h line 78](https://github.com/TheMaverickProgrammer/battlenetwork/blob/841e04a66b271dfce69c9f1c79a748d92adc9150/BattleNetwork/bnChronoXConfigReader.h#L78).
+
+```
+unsigned int vendor = sf::Joystick::getIdentification(GAMEPAD_1).vendorId;
+unsigned int product = sf::Joystick::getIdenfitication(GAMEPAD_1).productId;
+
+// Check if this vendor has a known product with button-mapping issues, then fix it...
+```
+
+### 3) Refactor loading animations
 Right now we have a TextureResourceManager who loads all the textures but its somehow an entity's sole responsibility to load and configure animation. Would make sense to have some sort of factory to hand the task to and receive a pointer to some animation. E.g.
 
 ```
@@ -28,10 +38,10 @@ MettaurAttackState::OnEnter(Mettaur& met) {
 }
 ```
 
-### 3) Use minimal dynamic casts
+### 4) Use minimal dynamic casts
 Dynamic casting is expensive and in some cases unavoidable. Since C++ has no immediate reflective operations about the class object, our best bet is to use `dynamic_cast`. In the main loop and in enemy update methods we over-use this operation. There needs to be a way to either force enemies to take in a `Player*` object at init or generalize the `Entity` class so that the function calls are the same.
 
-### 4) Component Refactoring
+### 5) Component Refactoring
 At this time components are both used as misc. drawables and internal for UI. Both are called components and both are used wildly different. [See this article](http://gameprogrammingpatterns.com/component.html) about writing efficient, decoupled C++ components and re-write the entity classes to support new components. Some other component ideas are:
 
 * Entity monitoring 
@@ -40,12 +50,12 @@ At this time components are both used as misc. drawables and internal for UI. Bo
 
 * Movement component -> Have various `FloatMove`, `FireMove`, `BasicMove` components that handle things like movement but also do extra stuff to their owner like take damage when walking on magma unless you have the `FireMove` component. 
 
-### 5) Debug Tools 
+### 6) Debug Tools 
 One of the goals is to port to mobile devices. Because resources are low, mobile requires smart memory management and smarter drawing calls. ~~As of now there's no immediate way to see FPS.~~ This is one addition we can add. We can also keep track of cycles between AI, Engine, Resource Loading, and Drawing to understand where our engine bottlenecks.
 
 In some dev branches we have timers to see loading times and now include FPS in the title. We still need to see a graph viewer similar to how web browsers show network usage for every loaded object.
 
-### 6) Refactor Drawable/DrawableLayers into Scene and SceneNodes
+### 7) Refactor Drawable/DrawableLayers into Scene and SceneNodes
 
 See [the official SFML docs](https://www.sfml-dev.org/tutorials/2.4/graphics-transform.php#object-hierarchies-scene-graph) on how to properly represent the SceneNode class.
 
