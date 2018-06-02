@@ -6,7 +6,9 @@ Maverick can code like no tomorrow. What we could really use are extra hands mak
 ![animation editor preview](https://photos-3.dropbox.com/t/2/AAC1pfB5VQjWeFJ4FBDH6mkQlJhAiE4fVy0UnWzVEpbGrA/12/1333628/png/32x32/3/1527415200/0/2/editor1.png/EOWhkAEY9-T74AQgBygH/UMW-PEJLcR99VDnXdubeFSlOkvJDm08Rbzry_ScYwqo?dl=0&preserve_transparency=1&size=1280x960&size_mode=3)
 
 ### 2) Controller Support
-I used a Hard Candy X-Box Controller to debug the gamepad support. I found a problem with SFML mapping the wrong buttons. I checked by vendor id and product id. You can see that code in [bnChronoxConfigReader.h line 78](https://github.com/TheMaverickProgrammer/battlenetwork/blob/841e04a66b271dfce69c9f1c79a748d92adc9150/BattleNetwork/bnChronoXConfigReader.h#L78).
+I used a Hard Candy X-Box Controller to debug the gamepad support. There's lots of other controllers I am sure will need custom support as well.
+
+Solve this by checking by vendor id and product id. You will need to print these values to console= and write them down. You can see that code in [bnChronoxConfigReader.h line 78](https://github.com/TheMaverickProgrammer/battlenetwork/blob/841e04a66b271dfce69c9f1c79a748d92adc9150/BattleNetwork/bnChronoXConfigReader.h#L78).
 
 ```
 unsigned int vendor = sf::Joystick::getIdentification(GAMEPAD_1).vendorId;
