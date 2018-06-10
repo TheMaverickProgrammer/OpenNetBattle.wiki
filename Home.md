@@ -4,7 +4,7 @@ This project is open source so that anyone can contribute art, ideas, and code. 
 * See [Known Bugs](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Known-Bugs)
 * See [How You Can Help](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Improvement-Tasks)
 
-When the engine is complete, content is what the players will be looking for. If you want to add some baddies, star as your favorite navi, or create a new chip, read on.
+Maybe you don't want to improve the engine and you have some great ideas you want to add to the gameplay. If you want to add some baddies, star as your favorite navi, or create a new chip, read on.
 
 > Note these docs may be unfinished or pertain instructions that are out of date. 
 
