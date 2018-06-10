@@ -8,7 +8,7 @@ When the engine is complete, content is what the players will be looking for. If
 
 > Note these docs may be unfinished or pertain instructions that are out of date. 
 
-* See [How To Create a Navi]
-* See [How To Create Enemies]
-* See [How To Create a Chip]
-* See [How To Create a PA]
+* See [How To Create a Navi](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Creating-New-Navis)
+* See [How To Create Enemies](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Creating-New-Enemies)
+* See [How To Create a Chip](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Creating-New-Chips)
+* See [How To Create a PA](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Creating-New-PAs)
