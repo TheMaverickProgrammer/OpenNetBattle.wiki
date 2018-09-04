@@ -1,16 +1,17 @@
 # Creating the new Navi
 To make a new navi to select, extend the `Player` class. 
 
-`
+```
 // Starman.h
 
 class Starman : public Player{
 ...
-};`
+};
+```
 
 Set custom properties here such as name, HP, can it float over tiles, etc.
 
-`
+```
 // Starman.cpp
 
 Starman::Starman() : Player(), AI<Starman>(this), animationComponent(this), healthUI(this) {
@@ -18,7 +19,7 @@ Starman::Starman() : Player(), AI<Starman>(this), animationComponent(this), heal
    this->hp = 300;
    this->isFloatShoe(true);
 }
-`
+```
 
 # Mapping the Animations
 
@@ -40,7 +41,7 @@ The engine will automatically apply the animations. For custom behavior, see and
 
 To add the navi to the navi select menu, we need to register the navi with the engine. Open up [QueueNaviRegistration.h](https://github.com/TheMaverickProgrammer/battlenetwork/blob/master/BattleNetwork/QueueNaviRegistration.h) and add the navi by creating a reference to a new `NaviInfo` object.
 
-`
+```
 #pragma once
 
 // Register these navis
@@ -65,7 +66,7 @@ void QueuNaviRegistration() {
   starmanInfo->SetNaviClass<Starman>();
   starmanInfo->SetSpecialDescription("Projectile chips turn into arrows w/ rapid fire");
 }
-`
+```
 
 This registration also tells the engine to expect the overworld sprites in the same texture atlas you made for your navi. It does the same for the `.animation` file.
 
