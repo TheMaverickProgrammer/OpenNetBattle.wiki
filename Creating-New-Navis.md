@@ -43,7 +43,7 @@ The engine plays the `PLAYER_OW_RD` animation for the overworld menu.
 
 # Applying the Animations
 
-The engine will automatically apply the animations. For custom battle behavior, see the later section, ["Extending the `PlayerControlledState` Behavior"]().
+The engine will automatically apply the animations. For custom battle behavior, see the later section, ["Extending the player behavior"](#extending-the-player-behavior).
 
 # Adding the Navi to the Selection Menu
 
