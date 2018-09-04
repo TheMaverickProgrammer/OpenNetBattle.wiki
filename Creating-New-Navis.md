@@ -1,9 +1,24 @@
 # Creating the new Navi
-To make a new navi to select, extend the `Playable` class. 
+To make a new navi to select, extend the `Player` class. 
 
-`class Starman : public Playable {
+`
+// Starman.h
+
+class Starman : public Player{
 ...
 };`
+
+Set custom properties here such as name, HP, can it float over tiles, etc.
+
+`
+// Starman.cpp
+
+Starman::Starman() : Player(), AI<Starman>(this), animationComponent(this), healthUI(this) {
+   this->name = "Starman";
+   this->hp = 300;
+   this->isFloatShoe(true);
+}
+`
 
 # Mapping the Animations
 
@@ -19,10 +34,49 @@ The Player states expects animations with the following key state names:
 * PLAYER_HEAL
 * PLAYER_SWING
 
-TODO: finish this page
-
-# Overworld
+The engine will automatically apply the animations. For custom behavior, see and extend the `PlayerInputControlled` state.
 
 # Adding the Navi to the Selection Menu
 
+To add the navi to the navi select menu, we need to register the navi with the engine. Open up [QueueNaviRegistration.h](https://github.com/TheMaverickProgrammer/battlenetwork/blob/master/BattleNetwork/QueueNaviRegistration.h) and add the navi by creating a reference to a new `NaviInfo` object.
+
+`
+#pragma once
+
+// Register these navis
+#include "bnPlayer.h"
+#include "bnStarman.h"
+// #include "bnYourCustomNaviHere.h"
+
+/***********************************************************************
+************    Register your custom navis here    *********************
+************************************************************************/
+
+void QueuNaviRegistration() {
+  /*********************************************************************
+  **********            Register megaman            ********************
+  **********************************************************************/
+  auto megamanInfo = NAVIS.AddSpot();  // Register and create a NaviInfo roster object
+  megamanInfo->SetNaviClass<Player>(); // Deffer loading of class type
+  megamanInfo->SetSpecialDescription("Star of the series. Well rounded stats."); // Set property
+
+  // Register the new Starman
+  auto starmanInfo = NAVIS.AddSpot();
+  starmanInfo->SetNaviClass<Starman>();
+  starmanInfo->SetSpecialDescription("Projectile chips turn into arrows w/ rapid fire");
+}
+`
+
+This registration also tells the engine to expect the overworld sprites in the same texture atlas you made for your navi. It does the same for the `.animation` file.
+
+# Extending the player behavior
+
+Every entity in the engine is controlled by an AI. Even the player uses a special AI state called `PlayerInputControlled` state. There will be some battle logic that your custom navi does not abide by. Maybe they have a boss-tier attack that allows them to move freely through the opponents side of the map. You will have to write this logic in yourself and the engine can load it instead of the default navi battle behavior.
+
 TODO
+
+# Debugging
+
+The engine will try and fill in missing items but adding custom code isn't always easy. See the output log files for any errors loading your files. Run in a debugger to catch any exceptions thrown during run-time.
+
+Be sure to always set the deferred class loader for the `NaviInfo` object.
