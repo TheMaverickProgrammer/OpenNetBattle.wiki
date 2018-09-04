@@ -18,6 +18,7 @@ Starman::Starman() : Player(), AI<Starman>(this), animationComponent(this), heal
    this->name = "Starman";
    this->hp = 300;
    this->isFloatShoe(true);
+   this->setTexture(LOAD_TEXTURE(STARMAN_TEXTURE_ATLAS)); // IMPORTANT! This changes the navi graphic to yours!
 }
 ```
 
@@ -53,7 +54,7 @@ To add the navi to the navi select menu, we need to register the navi with the e
 ************    Register your custom navis here    *********************
 ************************************************************************/
 
-void QueuNaviRegistration() {
+void QueueNaviRegistration() {
   /*********************************************************************
   **********            Register megaman            ********************
   **********************************************************************/
@@ -68,7 +69,11 @@ void QueuNaviRegistration() {
 }
 ```
 
-This registration also tells the engine to expect the overworld sprites in the same texture atlas you made for your navi. It does the same for the `.animation` file.
+This registration also tells the engine to expect the overworld sprites in the same texture atlas you made for your navi. It does the same for the `.animation` file. Everything is all in one place this way.
+
+# How It Works
+
+The function `QueueNaviRegistration()` is a function that hooks into the load phase of the game as soon as the window starts. It tells the engine to expect a number of navis with descriptions and class types. Once the graphics and audio is loaded, the engine begins instantiating instances of each navi in a roster resource found in `NaviRegistration.h`
 
 # Extending the player behavior
 
@@ -80,4 +85,4 @@ TODO
 
 The engine will try and fill in missing items but adding custom code isn't always easy. See the output log files for any errors loading your files. Run in a debugger to catch any exceptions thrown during run-time.
 
-Be sure to always set the deferred class loader for the `NaviInfo` object.
+Be sure to always set the deferred class loader for the `NaviInfo` object. Otherwise you'll have a sudden crash over a null pointer exception.
