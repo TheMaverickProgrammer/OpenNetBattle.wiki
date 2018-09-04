@@ -43,7 +43,7 @@ The engine plays the `PLAYER_OW_RD` animation for the overworld menu.
 
 # Applying the Animations
 
-The engine will automatically apply the animations. For custom battle behavior, see the later section, ["Extending the `PlayerInputControlled` State"]().
+The engine will automatically apply the animations. For custom battle behavior, see the later section, ["Extending the `PlayerControlledState` Behavior"]().
 
 # Adding the Navi to the Selection Menu
 
@@ -84,7 +84,7 @@ The function `QueueNaviRegistration()` is a function that hooks into the load ph
 
 # Extending the player behavior
 
-Every entity in the engine is controlled by an AI. Even the player uses a special AI state called `PlayerInputControlled` state. There will be some battle logic that your custom navi does not abide by. Maybe they have a boss-tier attack that allows them to move freely through the opponents side of the map. You will have to write this logic in yourself and the engine can load it instead of the default navi battle behavior.
+Every entity in the engine is controlled by an AI. Even the player uses a special AI state called `PlayerControlledState`. There will be some battle logic that your custom navi does not abide by. Maybe they have a boss-tier attack that allows them to move freely through the opponents side of the map. You will have to write this logic in yourself and the engine can load it instead of the default navi battle behavior.
 
 TODO
 
