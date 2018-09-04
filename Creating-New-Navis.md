@@ -34,9 +34,16 @@ The Player states expects animations with the following key state names:
 * PLAYER_SHOOT
 * PLAYER_CANNON
 * PLAYER_HEAL
-* PLAYER_SWING
+* PLAYER_SWORD
+* PLAYER_OW_RD
 
-The engine will automatically apply the animations. For custom behavior, see and extend the `PlayerInputControlled` state.
+# Overworld
+
+The engine plays the `PLAYER_OW_RD` animation for the overworld menu.
+
+# Applying the Animations
+
+The engine will automatically apply the animations. For custom battle behavior, see the later section, ["Extending the `PlayerInputControlled` State"]().
 
 # Adding the Navi to the Selection Menu
 
