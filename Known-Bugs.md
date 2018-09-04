@@ -1,2 +1,2 @@
-### 1) Charge Without Keypress 
-Going from chip menu to battle -> charge component charges without holding down charge key. This is because PlayerControlledState reads only two keyboard events: PRESSED and RELEASED. When charging and entering the chip state. RELEASED is fired but the player is not active to be updated with this event. We loose this event and re-entering battle, the game thinks we have not released the charge keyboard key.
+### 1) "Ghost" enemies
+In rare occasions an enemy will be deleted (HP = 0), the explosion sound plays, but the enemy is frozen white. All projectiles pass through it and the engine does not remove it from play effectively locking the player from moving on.
