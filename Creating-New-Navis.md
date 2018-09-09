@@ -47,7 +47,7 @@ The engine will automatically apply the animations. For custom battle behavior, 
 
 # Adding the Navi to the Selection Menu
 
-To add the navi to the navi select menu, we need to register the navi with the engine. Open up [QueueNaviRegistration.h](https://github.com/TheMaverickProgrammer/battlenetwork/blob/master/BattleNetwork/QueueNaviRegistration.h) and add the navi by creating a reference to a new `NaviInfo` object.
+To add the navi to the navi select menu, we need to register the navi with the engine. Open up [bnQueueNaviRegistration.h](https://github.com/TheMaverickProgrammer/battlenetwork/blob/master/BattleNetwork/bnQueueNaviRegistration.h) and add the navi by creating a reference to a new `NaviInfo` object.
 
 ```
 #pragma once
