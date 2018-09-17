@@ -16,7 +16,7 @@
 * chips won after battle should reveal like in the games
 
 # Other
-See the sidebar for technical improvements that need to be made in the engine. 
+See the sidebar for [technical improvements](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Improvement-Tasks) that need to be made in the engine. 
 
 
 ***
