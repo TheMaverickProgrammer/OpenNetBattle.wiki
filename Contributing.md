@@ -1,4 +1,4 @@
-# Here's Whats Left
+# Here's Whats Left In 2018
 * "BattleStart" text that squeezes in and out of the battle before movement begins and occurs every round
 * Implement Navi summon chips -> the battle routine does not support this at this time
 * Thrown projectiles
@@ -17,3 +17,14 @@
 
 # Other
 See the sidebar for technical improvements that need to be made in the engine. 
+
+
+***
+
+# 2019 Planned Features
+* PvP multiplayer
+* custom sprites and chip scripts are downloaded by opponent
+* playable overworld
+* PvP Matchmaking lobbies
+* Spectator mode
+* In-game recordings
