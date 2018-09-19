@@ -9,7 +9,7 @@
 * Lava tiles deals fire damage
 * Poison tiles deal damage
 * Mob registration class to register new mobs
-* Chai Script support for non-programmers
+* Chai Script support for modders and non-programmers
 
 # Purely Visual
 * chips selected have a "lock" sprite on the top-right of the chip cust
