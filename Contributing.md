@@ -1,6 +1,5 @@
 # Here's Whats Left In 2018
 * "BattleStart" text that squeezes in and out of the battle before movement begins and occurs every round
-* Implement Navi summon chips -> the battle routine does not support this at this time
 * Thrown projectiles
 * Finish ProgsMan
 * Write SpaceMan
