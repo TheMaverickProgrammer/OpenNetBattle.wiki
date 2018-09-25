@@ -1,5 +1,9 @@
+# In Progress
+* SceneNodes -- completely refactor the way graphics are drawn in the engine. See branch `SceneNodes`
+* Components -- completely refactor the way battle components are managed. Reference [Unity's Component System](https://stackoverflow.com/questions/44105058/how-does-unitys-getcomponent-work).
+* Chip Summons -- Now that we have a working proof of concept, refactor into a clean and reusable solution. Ideally one that doesn't use a bunch of classes. Maybe lambdas.
+
 # Here's Whats Left In 2018
-* "BattleStart" text that squeezes in and out of the battle before movement begins and occurs every round
 * Thrown projectiles
 * Finish ProgsMan
 * Write SpaceMan
