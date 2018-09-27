@@ -65,13 +65,11 @@ void QueueNaviRegistration() {
   /*********************************************************************
   **********            Register megaman            ********************
   **********************************************************************/
-  auto megamanInfo = NAVIS.AddSpot();  // Register and create a NaviInfo roster object
-  megamanInfo->SetNaviClass<Player>(); // Deffer loading of class type
+  auto megamanInfo = NAVIS.AddSpot<Player>();  // Register and create a NaviInfo roster object
   megamanInfo->SetSpecialDescription("Star of the series. Well rounded stats."); // Set property
 
   // Register the new Starman
-  auto starmanInfo = NAVIS.AddSpot();
-  starmanInfo->SetNaviClass<Starman>();
+  auto starmanInfo = NAVIS.AddSpot<Starman>();
   starmanInfo->SetSpecialDescription("Projectile chips turn into arrows w/ rapid fire");
 }
 ```
