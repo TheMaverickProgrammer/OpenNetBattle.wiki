@@ -29,8 +29,18 @@ Now you can play BattleNetwork:
 ./battlenetwork
 ```
 
+![screenshot-ubuntu](https://imgur.com/a/rLseeN0)
+
 ## Mac OS
-TODO
+Compiling on mac is almost identical to Linux with one extra step: you must have the SFML Framework dependencies installed in `Library/Framework` on your mac. See [here](https://www.sfml-dev.org/tutorials/2.5/start-osx.php) for help. Follow the same steps for Linux, running make, providing the `/resources` folder, and set your `LD_LIBRARY_PATH` variable.
+
+Then run 
+
+```
+./battlenetwork
+```
+
+![screenshot-mac](https://imgur.com/QyEPlhc)
 
 ## Android
 TODO
