@@ -1,5 +1,8 @@
 # Building
-Battlenetwork can be compiled on any computer or device that has a compiler with C++11 support or higher. It uses SFML 2.5 for the media layer. Efforts have been made to document the steps required to get the engine running on most user's devices.
+Battlenetwork can be compiled on any computer or device that has a compiler with C++11 support or higher. It uses SFML 2.5 for the media layer. **You do not need to build anything from scratch**. The project comes with all the dependencies placed in the `/extern` folder. If You are on a new OS that is not documented here, you _will_ need to build SFML 2.5 from source and provide those built libraries.
+
+
+Efforts have been made to document the steps required to get the engine running on most user's devices.
 
 ## Windows
 Windows is the easiest. All you need is Visual Studio. A solution file can be found in the root directory of the repo. Open it up and click the green play button. VS will begin building the engine and will run as soon as it is finished. 
