@@ -3,7 +3,7 @@
 * Components -- completely refactor the way battle components are managed. Reference [Unity's Component System](https://stackoverflow.com/questions/44105058/how-does-unitys-getcomponent-work).
 * Chip Summons -- Now that we have a working proof of concept, refactor into a clean and reusable solution. Ideally one that doesn't use a bunch of classes. Maybe lambdas.
 
-# Here's Whats Left In 2018
+# Here's What Was Left Over From 2018
 * Thrown projectiles
 * Finish ProgsMan
 * Write SpaceMan
@@ -12,7 +12,7 @@
 * Lava tiles deals fire damage
 * Poison tiles deal damage
 * Mob registration class to register new mobs
-* Scriptting support for modders and non-programmers
+* Scripting support for modders and non-programmers
 
 # Purely Visual
 * chips selected have a "lock" sprite on the top-right of the chip cust
@@ -24,7 +24,7 @@ See the sidebar for [technical improvements](https://github.com/TheMaverickProgr
 
 ***
 
-# 2019 Planned Features
+# TBD Planned Features
 * PvP multiplayer
 * custom sprites and chip scripts are downloaded by opponent
 * playable overworld
