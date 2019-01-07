@@ -1,2 +1,5 @@
 ### 1) "Ghost" enemies
 In rare occasions an enemy will be deleted (HP = 0), the explosion sound plays, but the enemy is frozen white. All projectiles pass through it and the engine does not remove it from play effectively locking the player from moving on.
+
+### 2) [Refactor issue] extra call to `this->Update(0)` in AI class when changing states
+After the mob intro callback is invoked, all entities should be change to their assigned Default States. When this happens now, all mobs go invisible until the first round begins. This is somehow due to fixing the ChangeState procedure, queuing the next state as opposed to changing from inside another state. Printing to the console, I see that the mob is set to `NoState` which shouldn't be happening. Adding `this->Update(0)` inside the AI class allows the AI to change to the new state machine from the queue and fixes this issue temporarily.
