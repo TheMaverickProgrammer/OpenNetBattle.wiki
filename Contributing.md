@@ -9,8 +9,6 @@
 * Write SpaceMan
 * Chip folder organization screen 
 * Misc Drawable Components should have priority values for components that draw _under_ sprites like auras
-* Lava tiles deals fire damage
-* Poison tiles deal damage
 * Mob registration class to register new mobs
 * Scripting support for modders and non-programmers
 
