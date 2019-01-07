@@ -45,4 +45,4 @@ PA name="No Entry" iconIndex="232" damage="1" type="Normal"
 # Registering the PA chip in ChipUseListener
 Just like our chips, the battle engine does not know what to do with this PA chip. The same steps are required to register and tell the battle engine how this chip affect enemies and the field.
 
-TODO: finish page
+The PA Chip is treated like every other chip in the engine. You must handle the chip in the ChipUseListener class the same way.
