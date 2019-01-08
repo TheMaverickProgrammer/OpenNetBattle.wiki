@@ -13,7 +13,6 @@
 * Scripting support for modders and non-programmers
 
 # Purely Visual
-* chips selected have a "lock" sprite on the top-right of the chip cust
 * chips won after battle should reveal like in the games
 
 # Other
