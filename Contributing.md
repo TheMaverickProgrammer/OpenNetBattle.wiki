@@ -6,7 +6,6 @@
 # Here's What Was Left Over From 2018
 * Thrown projectiles
 * Finish ProgsMan
-* Chip folder organization screen 
 * Misc Drawable Components should have priority values for components that draw _under_ sprites like auras
 * Mob registration class to register new mobs
 * Scripting support for modders and non-programmers
