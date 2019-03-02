@@ -8,7 +8,7 @@
 1. Playable character scripting
 
 # Purely Visual
-* Animation "timing" - when and how attacks should be spawned are hardcoded atm. Submitting what accurate frames should be will help make the engine more accurate.
+* Animation "timing" - The animation itself is scripted in the `.animation` files in your `/resources` folder. But when and how attacks should be spawned are hardcoded atm. Submitting what accurate frames should be will help make the engine more accurate.
 
 # Other
 See the sidebar for [technical improvements](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Improvement-Tasks) that need to be made in the engine. 
