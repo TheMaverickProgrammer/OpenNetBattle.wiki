@@ -2,6 +2,7 @@
 * Submitting accurate frame number for movement/attacking/behavior will help make the engine more accurate.
 
 # In Progress
+* android 
 
 # Here's What Was Left Over From 2018
 * Scripting support for modders and non-programmers 
@@ -10,7 +11,7 @@
 3. Playable character scripting
 
 * Chip modifier pipeline
-1. + atk chips can increase damage of the chip before
+1. atk chips can increase damage of the chip before
 2. Write a chip API and pipeline before adding to the player's ChipUsePublisher list that handles what happens to a chip before and after this chip in queue. e.g. Accept(Chip* before) and Accept(Chip* after) 
 
 # Other
