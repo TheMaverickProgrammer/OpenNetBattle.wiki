@@ -1,3 +1,6 @@
+# WARNING
+This wiki and the following information mostly pertains to `#master` branch tagged `v1.0`
+
 # Building
 Battlenetwork can be compiled on any computer or device that has a compiler with C++14 support or higher. It uses SFML 2.5 for the media layer and supports GLSL 1.10 so it will work on even smaller devices. **You do not need to build anything from scratch**. The project comes with all the dependencies placed in the `/extern` folder.
 
