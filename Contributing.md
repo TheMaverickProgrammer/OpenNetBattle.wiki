@@ -1,25 +1,16 @@
+# Coding Style
+1. Functions and Classes are always **Capitalized**. Some libs use camel case (Swoosh and SFML). Tolerate them as much as possible.
+2. [SOLID](https://medium.com/successivetech/s-o-l-i-d-the-first-5-principles-of-object-oriented-design-with-php-b6d2742c90d7) principles. I know some classes are not doing this, they should be refactored.
+3. Long function names are better than cryptic function names
+4. Doxygen-style documentation
+5. Unless impossible, code implementation goes in `.cpp` file and declarations go in `.h` file.
+6. Unless static type, no globals. Static types should be namespace-scoped by a class
+7. Prefer elegant design over hacking it together "it just works". This is game engine, so API matters most.
+
 # Always Welcome
 * Submitting accurate frame number for enemy/character movement/attacking/animations will help make the engine play more accurately. 
 
-# In Progress
-* Chip scripting
-* V2.0 release
-
-# Here's What Was Left Over From  Winter 2019
-1. Enemy scripting
-2. Playable character scripting
-3. A better chip summon system -> I want to use time-based action list so that linking action sequences together has a predictable accumulative length. This will prevent poorly written summon sequences to hang the game (by never completing). The whole chip summons API itself is hackish and needs to be redesigned too.
-4. New chip API. Chips should be able to digest the chips before and after them (for cases like Atk+10 or Wood chips that absorb other wood chips). I have a hackish one in place that simply checks for incoming names and is hard-coded. Chips need an API anyway if scripting is going to happen.
-5. Refactored BattleScene. It is a huge mess. It began very simple and then I ended up using boolean flags for basic state management. Over time I learned there were more intermediate steps in the battle sequences and as such ended with too many booleans and timers. Some logic code is in the Draw() step because of the first design before we even use Swoosh Activity's. 
-
-# Other
-See the sidebar for [technical improvements](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Improvement-Tasks) that need to be made in the engine. 
-
-***
-
 # TBD Planned Features
-_These really depend on how well the engine is received by the fans and how I'm feeling about the project once I've completed the above main tasks_
-
 * PvP multiplayer
 * custom sprites and chip scripts are downloaded by opponent
 * playable overworld
