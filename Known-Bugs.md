@@ -1,1 +1,1 @@
-### No recorded or remaining bugs as of this time
+See [projects](https://github.com/TheMaverickProgrammer/OpenNetBattle/projects) tab.
