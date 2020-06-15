@@ -1,7 +1,12 @@
-# WARNING
-This wiki and the following information mostly pertains to `#master` branch tagged `v1.0`
+# How to build Development Branch (Latest)
+Warning, `#development` branch is stable but also experimental! You will have the latest and greatest code
 
-# Building
+[Watch the youtube tutorial](https://www.youtube.com/watch?v=4yVbCUbl5Xk) to build, compile, and play the game!
+
+# How to build v1.0 (Old Circa 2019)
+The following information mostly pertains to `#master` branch tagged `v1.0`
+
+## Building
 Battlenetwork can be compiled on any computer or device that has a compiler with C++14 support or higher. It uses SFML 2.5 for the media layer and supports GLSL 1.10 so it will work on even smaller devices. **You do not need to build anything from scratch**. The project comes with all the dependencies placed in the `/extern` folder.
 
 Efforts have been made to document the steps required to get the engine running on most user's devices.
@@ -44,23 +49,8 @@ Then run
 
 ![screenshot-mac](https://i.imgur.com/QyEPlhc.png)
 
-## Android
-TODO
-
 # Contributing
 
 This project is open source so that anyone can contribute art, ideas, and code. This is a big undertaking and the foundation is nearly complete. Please refer to the following links to see the state of the engine and how you can help.
 
 * See [Contributing Guidelines](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Contributing)
-* See [Known Bugs](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Known-Bugs)
-
-# How You Can Help
-
-Maybe you don't want to improve the engine and you have some great ideas you want to add to the gameplay. If you want to add some baddies, star as your favorite navi, or create a new chip, read on.
-
-> Note these docs may be unfinished or pertain instructions that are out of date. 
-
-* See [How To Create a Navi](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Creating-New-Navis)
-* See [How To Create Enemies](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Creating-New-Enemies)
-* See [How To Create a Chip](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Creating-New-Chips)
-* See [How To Create a PA](https://github.com/TheMaverickProgrammer/battlenetwork/wiki/Creating-New-PAs)
