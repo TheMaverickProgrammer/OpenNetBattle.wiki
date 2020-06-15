@@ -8,7 +8,7 @@
 7. Prefer elegant design over hacking it together "it just works". This is game engine, so API matters most.
 
 # Always Welcome
-* Submitting accurate frame number for enemy/character movement/attacking/animations will help make the engine play more accurately. 
+Submitting accurate frame number for enemy/character movement/attacking/animations will help make the engine play more accurately. 
 
 # TBD Planned Features
 * PvP multiplayer
