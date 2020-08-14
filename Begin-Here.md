@@ -3,6 +3,26 @@ Warning, `#development` branch is stable but also experimental! You will have th
 
 [Watch the youtube tutorial](https://www.youtube.com/watch?v=4yVbCUbl5Xk) to build, compile, and play the game!
 
+# Unix OS
+Build and install [vcpkg](https://github.com/microsoft/vcpkg). Make sure it is in your system PATH.
+
+`vcpkg install poco`
+
+Then install the following:
+```
+apt-get install cmake-qt-gui
+apt-get install libvorbis-dev
+apt-get install libopenal-dev
+apt-get install libfreetype-dev
+apt-get install libflac++-dev
+```
+
+Use cmake-gui to build the source code. Be sure to set `CMAKE_TOOLCHAIN_FILE` to the vcpkg's cmake script.
+
+I have had a good experience with CodeBlocks as the IDE using Makefile generator.
+
+Configure, Generate, then Build, and finally Run!
+
 # How to build v1.0 (Old Circa 2019)
 The following information mostly pertains to `#master` branch tagged `v1.0`
 
