@@ -11,9 +11,11 @@
 Submitting accurate frame number for enemy/character movement/attacking/animations will help make the engine play more accurately. 
 
 # TBD Planned Features
-* PvP multiplayer
+* ~~PvP multiplayer~~
 * custom sprites and chip scripts are downloaded by opponent
 * playable overworld
 * PvP Matchmaking lobbies
 * Spectator mode
 * In-game recordings
+
+* Items marked out ~~like this~~ are in progress
