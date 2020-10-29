@@ -18,4 +18,4 @@ Submitting accurate frame number for enemy/character movement/attacking/animatio
 * Spectator mode
 * In-game recordings
 
-* Items marked out ~~like this~~ are in progress
+Items marked out ~~like this~~ are in progress
