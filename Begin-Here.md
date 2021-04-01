@@ -7,8 +7,7 @@ Warning, `#development` branch is stable but also experimental! You will have th
 # Unix OS
 Build and install [vcpkg](https://github.com/microsoft/vcpkg). Make sure it is in your system PATH.
 
-`vcpkg install poco`
-`vcpkg install lua`
+`vcpkg install poco sol2 lua`
 
 Then install the following:
 ```
