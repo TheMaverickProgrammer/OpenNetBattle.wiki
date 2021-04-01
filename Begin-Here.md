@@ -8,6 +8,7 @@ Warning, `#development` branch is stable but also experimental! You will have th
 Build and install [vcpkg](https://github.com/microsoft/vcpkg). Make sure it is in your system PATH.
 
 `vcpkg install poco`
+`vcpkg install lua`
 
 Then install the following:
 ```
