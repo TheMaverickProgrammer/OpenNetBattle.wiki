@@ -22,6 +22,16 @@ apt-get install libflac++-dev
 Use cmake-gui to build the source code. Be sure to set `CMAKE_TOOLCHAIN_FILE` to the vcpkg's cmake script.
 Mine is located at `vcpkg/scripts/buildsystems/vcpkg.cmake`
 
+If you're having trouble with the GUI, you can use cmake from CLI to create a build folder:
+
+```
+mkdir build
+cd build
+cmake .. -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]/scripts/buildsystems/vcpkg.cmake
+```
+
+From the build folder you can use `make` to compile the project.
+
 I have had a good experience with CodeBlocks as the IDE using Makefile generator.
 
 Configure, Generate, then Build, and finally Run!
