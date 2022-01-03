@@ -13,7 +13,7 @@ When you first download and play the game, you will be greeted by Mr. Prog who i
 
 ![greetings](https://dl.dropbox.com/s/1c35zgskgxd9gx4/first_download_view_0.png)
 
-Join the discord and in the channel window, expend the `Play` categories. From here click on `#mods` to enter the mods channel.
+Join the [discord](https://discord.gg/yAK9MG2) and in the channel window, expend the `Play` categories. From here click on `#mods` to enter the mods channel.
 
 ![discord](https://dl.dropbox.com/s/fqpfbaald19rmfa/first_download_view_4.png)
 
