@@ -22,7 +22,7 @@ The Battle network games are very precise when it comes to their inner-workings.
 * ⭐⭐⚫ Keristero - EZ Scripts for EZ overworld quest building. Gung-ho community creator. Double boosted discord server
 * ⭐⚫⚫ Pheelbert - godfather project that I forked and he helped me clean up some early code! The tile movement logic is highly borrowed from his designs!
 * ⭐⚫⚫ PlayerZero - [major contributor] animated a ton of enemies, navis, and attacks. They contributed to the navi data used for attacks and charging. They have also helped quality test other aspects of the game.
-* DJRezzed - fireburn, elecpulse, falzar, puck hit, wind rack sfx, navi cust sound fx, and in general all missing sfx... Neurolink custom art, custom MIDI files and sound fonts for that authentic retro experience!
+* DJRezzed - fireburn, elecpulse, falzar, puck hit, wind rack sfx, navi cust sound fx, and in general all missing sfx... Neurolink custom art, custom MIDI files and sound fonts for that authentic retro experience! Provided v2 play guide as pdf.
 * Shale - Verbose chip descriptions in library idea. Buster Pew SFX rip. Counter star graphic. No support chip icon. Buster chink animation.
 * Dunstan - missing HP glyphs. Confirmed stun times. Confirmed slide + KO behavior. Complete text library of all chips.
 * Mint - battle text sprites
