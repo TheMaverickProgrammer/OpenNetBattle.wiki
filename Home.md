@@ -1,1 +1,1 @@
-Welcome to the OpenNetBattle wiki!
+Click on one of the other links on the right
