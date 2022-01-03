@@ -106,4 +106,4 @@ _(click picture for a video)_
 
 Have fun!
 
-\- TheMaverickProgrammer (aka `jamesking`)
+\- TheMaverickProgrammer (aka _jamesking_)
