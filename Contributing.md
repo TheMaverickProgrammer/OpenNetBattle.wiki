@@ -6,6 +6,7 @@
 5. Unless impossible, code implementation goes in `.cpp` file and declarations go in `.h` file.
 6. No globals or singleton classes.
 7. Prefer elegant design over hacking it together "it just works". This is game engine, so API matters most.
+8. Do not abuse `auto`. I'm guilty of this and am slowly correcting them.
 
 # Community
 Join the developers and content creators on the discord [here](https://discord.gg/yAK9MG2)
