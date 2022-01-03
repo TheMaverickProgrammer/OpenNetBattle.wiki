@@ -4,6 +4,8 @@ Click on the links below to jump around the guide.
 * [Getting Started](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#getting-started)
 * [Binding Keyboard and Gamepad](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#binding-keyboard-and-gamepad)
 * [Joining Servers](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#joining-servers)
+* [Custom Servers]
+* [Custom Chips]
 
 # Getting Started 
 
@@ -72,12 +74,18 @@ A destination address can be a domain name like `keristero.xyz` or an IP-port pa
 
 ![Enter destination](https://dl.dropbox.com/s/caqex0712hh63fv/change_ip_ctrl_paste.png)
 
-With servers, there's no limit to the mechanics of the world you're about to enter. Some servers have scripted quests while others aim to be authentic remakes of the original games. 
+Once the warp lights up, you know the connection is OK! Walk into the tile to download the next area. Be patient as it might take some time, but
+the content is cached locally so you won't need to re-download anything again!
+
+# Custom Servers
+
+With custom servers, there's no limit to the mechanics of the world you're about to enter. Some servers have scripted quests while others aim to be authentic remakes of the original games. 
 
 ![accept quest](https://dl.dropbox.com/s/3hd0j74pv30lony/pvp_1.png)
+
 ![central 2](https://dl.dropbox.com/s/r5ip6umuinj8smz/shopkeep_before.png)
 
-Some servers let you farm, play tag, even PVP from overworld by interacting with other players!
+Some servers let you farm, play tag, or PVP from overworld by interacting with other players!
 
 ![farming](https://dl.dropbox.com/s/3gu0zvshsmw2bh5/farm.png)
 
@@ -86,6 +94,12 @@ Some servers let you farm, play tag, even PVP from overworld by interacting with
 And some servers are something completely different.
 
 ![penguin server](https://dl.dropbox.com/s/vscap7bmhopsr40/club_penguin.png)
+
+# Custom Chips
+
+With LUA scripting, you can write your own chips and use them in battle - even online PVP!
+
+[custom chips](https://www.dropbox.com/s/mmf3ytk9o1bp1xf/custom_chips.mp4)
 
 Have fun!
 
