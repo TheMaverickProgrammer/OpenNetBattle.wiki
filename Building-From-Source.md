@@ -7,7 +7,7 @@ Warning, `#development` branch is stable but also experimental! You will have th
 # Unix OS
 Build and install [vcpkg](https://github.com/microsoft/vcpkg). Make sure it is in your system PATH.
 
-`vcpkg install poco sol2 lua`
+`vcpkg install poco fluidsynth lua`
 
 Then install the following:
 ```
@@ -34,19 +34,6 @@ From the build folder you can use `make` to compile the project.
 I have had a good experience with CodeBlocks as the IDE using Makefile generator.
 
 Configure, Generate, then Build, and finally Run!
-
-# How to build v1.0 (Old Circa 2019)
-The following information mostly pertains to `#master` branch tagged `v1.0`
-
-## Building
-Battlenetwork can be compiled on any computer or device that has a compiler with C++14 support or higher. It uses SFML 2.5 for the media layer and supports GLSL 1.10 so it will work on even smaller devices. **You do not need to build anything from scratch**. The project comes with all the dependencies placed in the `/extern` folder.
-
-Efforts have been made to document the steps required to get the engine running on most user's devices.
-
-## Windows
-Windows is the easiest. All you need is Visual Studio. A solution file can be found in the root directory of the repo. Open it up and click the green play button. VS will begin building the engine and will run as soon as it is finished. 
-
-To copy and transfer the executable, VS outputs the program in the `x64/Debug` and `x64/Release` folders. Be sure to copy and paste the `Battlenetwork/resources` folder into these directories so that each build has the latest version of all the assets used.
 
 ## Linux
 In the root directory of the repo there is a makefile. Run `make clean && make` to build the engine. It will output an executable to the `/Debug` folder. All the executable needs is the `/resources` folder. You can move this executable anywhere and copy the `/resources` folder next to it.
