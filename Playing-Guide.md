@@ -1,3 +1,5 @@
+![banner](https://dl.dropbox.com/s/ql3dcer8liodxk6/banger2.png)
+
 # Index
 Click on the links below to jump around the guide.
 
@@ -105,5 +107,3 @@ _(click picture for a video)_
 Have fun!
 
 \- TheMaverickProgrammer (aka `jamesking`)
-
-![banner](https://dl.dropbox.com/s/ql3dcer8liodxk6/banger2.png)
