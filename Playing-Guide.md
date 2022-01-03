@@ -2,8 +2,8 @@
 Click on the links below to jump around the guide.
 
 * [Getting Started](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#getting-started)
-* [https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#binding-keyboard-and-gamepad](Binding Keyboard and Gamepad)
-* [https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#joining-servers](Joining Servers)
+* [Binding Keyboard and Gamepad](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#binding-keyboard-and-gamepad)
+* [Joining Servers](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#joining-servers)
 
 # Getting Started 
 
