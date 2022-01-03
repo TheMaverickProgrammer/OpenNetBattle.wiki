@@ -14,25 +14,25 @@ Join the developers and content creators on the discord [here](https://discord.g
 The Battle network games are very precise when it comes to their inner-workings. The engine saw many deep refactors that left me with sleepless nights but it was worth it. I could not have gotten this far without the help from many contributors ranging from code contributions, art, and general battle network knowledge helping me shape this project up and getting closer to the original goals of an accurate and robust engine.
 
 * ⭐⭐⭐ Mars - Guidance / co-designer... at this point the game is 50% mars' project too!
-* ⭐⭐ Konstinople - [major contributor] Improved, scriptable overworld server complete with integration with the engine. boosted the discord server.
-* ⭐⭐ Pion - Scripting support fixes in C++, lua documentation, title screen
-* ⭐⭐ D3str0y3d255 - Navis galore, edits and maps for central server, made and manages 7 servers (and counting), helped write some guides, recorded overworld creation video, joined in epic co-op streams for entertainment, avid tester of server functionality/ found some bugs in engine, collected tiles and sprites/animated a good amount of backgrounds, scavenger of resources (on and off stream)
-* ⭐ PlayerZero - [major contributor] animated a ton of enemies, navis, and attacks. They contributed to the navi data used for attacks and charging. They have also helped quality test other aspects of the game.
+* ⭐⭐   Konstinople - [major contributor] Improved, scriptable overworld server complete with integration with the engine. boosted the discord server.
+* ⭐⭐   Pion - Scripting support fixes in C++, lua documentation, title screen
+* ⭐⭐   D3str0y3d255 - Navis galore, edits and maps for central server, made and manages 7 servers (and counting), helped write some guides, recorded overworld creation video, joined in epic co-op streams for entertainment, avid tester of server functionality/ found some bugs in engine, collected tiles and sprites/animated a good amount of backgrounds, scavenger of resources (on and off stream)
+* ⭐⭐   Keristero - EZ Scripts for EZ overworld quest building. Gung-ho community creator. Double boosted discord server
+* ⭐     Pheelbert - godfather project that I forked and he helped me clean up some early code! The tile movement logic is highly borrowed from his designs!
+* ⭐     PlayerZero - [major contributor] animated a ton of enemies, navis, and attacks. They contributed to the navi data used for attacks and charging. They have also helped quality test other aspects of the game.
 * Shale - Verbose chip descriptions in library idea. Buster Pew SFX rip. Counter star graphic. No support chip icon. Buster chink animation.
 * Dunstan - missing HP glyphs. Confirmed stun times. Confirmed slide + KO behavior. Complete text library of all chips.
 * Mint - battle text sprites
 * Gray Nine - Double/Triple delete mechanic specifics. Team Tile frame times.
-* Zeek - HQ Mobile screenshots
+* Zeek - HQ Mobile screenshots for v1
 * Salad - perfected player controls in battle
 * CosmicNobab - SwapGator, Barky, and Life Sucker
 * FrozenLake - heel navi animations, more tiles, new .animation for tiles
 * DJRezzed - fireburn, elecpulse, falzar, puck hit, wind rack sfx, navi cust sound fx, and in general all missing sfx... Neurolink spritesinc
 * Kuri - emote fixes, ow tile fixes, custom login widget, dab megaman
-* Pheelbert - godfather project that I forked and he helped me clean up some early code
 * jontheburger - battle system emotion window
 * Gemini - manjaro/gcc support + character icon edits
 * Poly - manjaro/clang mingw + client login on manjaro
 * kyqurikan - Dedicated server with hefty specs
 * Learn2fly - discord server boost
-* Keristero - double boosted discord server
-* Wheeler - double boosted discord server
+* Wheeler - all around cool dog and double boosted discord server
