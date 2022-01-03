@@ -8,4 +8,4 @@
 7. Prefer elegant design over hacking it together "it just works". This is game engine, so API matters most.
 
 # Community
-Join the developers and content creators on the discord [here]
+Join the developers and content creators on the discord [here](https://discord.gg/yAK9MG2)
