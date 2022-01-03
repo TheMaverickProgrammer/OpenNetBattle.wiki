@@ -1,1 +1,0 @@
-# This page is undergoing heavy rewriting please wait for master branch tagged v2.0 
