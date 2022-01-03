@@ -100,9 +100,10 @@ And some servers are something completely different.
 With LUA scripting, you can write your own chips and use them in battle - even online PVP!
 
 [![custom chip](https://dl.dropbox.com/s/173g2xnhbyslcaq/area_eater.png)](https://www.dropbox.com/s/mmf3ytk9o1bp1xf/custom_chips.mp4)
+_(click picture for a video)_
 
 Have fun!
 
-- TheMaverickProgrammer (aka `jamesking`)
+\- TheMaverickProgrammer (aka `jamesking`)
 
 ![banner](https://dl.dropbox.com/s/ql3dcer8liodxk6/banger2.png)
