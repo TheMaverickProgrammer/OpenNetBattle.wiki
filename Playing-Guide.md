@@ -64,7 +64,29 @@ When you're done re-binding all of your keys, press your dedicated cancel button
 ![Save changes](https://dl.dropbox.com/s/wkldq2dfk75f3bs/save_settings.png)
 
 # Joining Servers
-From your homepage in overworld, approach the Mr. Prog on your left. This Mr. Prog will open a textbox to let you `CTRL + V` to paste or type in the destination address of the warp tile. 
+From your homepage in overworld, approach the Mr. Prog on your left. This Mr. Prog will open a textbox to let you `CTRL + V` to paste or type in the destination address of the warp tile. The Mr. Prog on the right tells you the health status of the server your warp is connected to. He may tell you that the server is too old or too new to play on and that you'll need to upgrade accordingly. 
+
+![Change destination](https://dl.dropbox.com/s/c9lr16phefprxxs/change_ip.png)
 
 A destination address can be a domain name like `keristero.xyz` or an IP-port pair like ``
-![Enter destination](https://dl.dropbox.com/s/c9lr16phefprxxs/change_ip.png)
+
+![Enter destination](https://dl.dropbox.com/s/caqex0712hh63fv/change_ip_ctrl_paste.png)
+
+With servers, there's no limit to the mechanics of the world you're about to enter. Some servers have scripted quests while others aim to be authentic remakes of the original games. 
+
+![accept quest](https://dl.dropbox.com/s/3hd0j74pv30lony/pvp_1.png)
+![central 2](https://dl.dropbox.com/s/r5ip6umuinj8smz/shopkeep_before.png)
+
+Some servers let you farm, play tag, even PVP from overworld by interacting with other players!
+
+![farming](https://dl.dropbox.com/s/3gu0zvshsmw2bh5/farm.png)
+
+![liberation missions](https://dl.dropbox.com/s/icfpmge1c7dbecp/social_4.png)
+
+And some servers are something completely different.
+
+![penguin server](https://dl.dropbox.com/s/vscap7bmhopsr40/club_penguin.png)
+
+Have fun!
+
+![banner](https://dl.dropbox.com/s/ql3dcer8liodxk6/banger2.png)
