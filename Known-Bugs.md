@@ -1,1 +1,1 @@
-See [projects](https://github.com/TheMaverickProgrammer/OpenNetBattle/projects) tab.
+See [projects](https://github.com/TheMaverickProgrammer/OpenNetBattle/projects) tab. 📝
