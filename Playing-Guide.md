@@ -4,8 +4,8 @@ Click on the links below to jump around the guide.
 * [Getting Started](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#getting-started)
 * [Binding Keyboard and Gamepad](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#binding-keyboard-and-gamepad)
 * [Joining Servers](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#joining-servers)
-* [Custom Servers]
-* [Custom Chips]
+* [Custom Servers](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#custom-servers)
+* [Custom Chips](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Playing-Guide#custom-chips)
 
 # Getting Started 
 
