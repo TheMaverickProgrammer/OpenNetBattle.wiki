@@ -3,6 +3,8 @@
 # Windows
 [Watch the youtube tutorial](https://www.youtube.com/watch?v=4yVbCUbl5Xk) to build, compile, and play the game!
 
+_Note: You now need to run_ `vcpkg install fluidsynth:x64-windows` _before running cmake_ (1/3/2022)
+
 # Unix OS
 Build and install [vcpkg](https://github.com/microsoft/vcpkg). Make sure it is in your system PATH.
 
