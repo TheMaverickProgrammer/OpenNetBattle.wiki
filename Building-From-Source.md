@@ -1,5 +1,4 @@
-# How to build Development Branch (Latest)
-Warning, `#development` branch is stable but also experimental! You will have the latest and greatest code
+`#development` branch is stable but also experimental! You will have the latest and greatest code
 
 # Windows
 [Watch the youtube tutorial](https://www.youtube.com/watch?v=4yVbCUbl5Xk) to build, compile, and play the game!
