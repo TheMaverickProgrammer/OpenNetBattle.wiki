@@ -15,11 +15,11 @@ When you first download and play the game, you will be greeted by Mr. Prog who i
 
 ![greetings](https://dl.dropbox.com/s/1c35zgskgxd9gx4/first_download_view_0.png)
 
-Join the [discord](https://discord.gg/yAK9MG2) and in the channel window, expend the `Play` categories. From here click on `#mods` to enter the mods channel.
+Join the [discord](https://discord.gg/yAK9MG2) and in the channel window, expand the `Play` categories. From here click on `#mods` to enter the mods channel.
 
 ![discord](https://dl.dropbox.com/s/fqpfbaald19rmfa/first_download_view_4.png)
 
-Search for navi mods and chip mods while you are here. `[CUS]` means "custom" and `[OFC]` means "official" as in, they aim to duplicate the game's original content. More tags may follow to hint what kind of mod it is e.g. `[OFC][NCP][BN6]` means "official navi cust part from bn6"
+Search for navi mods and chip mods while you are here. `[CUS]` means "custom" and `[OFC]` means "official" as in, they aim to duplicate the game's original content. More tags may follow to hint what kind of mod it is e.g. `[OFC][NCP][BN6]` means "Official Navi Cust part from bn6"
 
 I'm going to download Protoman
 
@@ -34,7 +34,7 @@ Mods are just `.zip` files that have an `entry.lua` file inside of them. **DO NO
 ![root](https://dl.dropbox.com/s/jx5hzn5zyzkvo8n/first_download_view.png)
 ![mods folder](https://dl.dropbox.com/s/isqeqjh2wzqjol0/first_download_view_2.png)
 
-Paste your mod in one of the corresponding folders. For protoman, paste the `.zip` inside the `players` folder.
+Paste your mod in one of the corresponding folders. For Protoman, paste the `.zip` inside the `players` folder.
 
 1. Blocks  - Navi Cust Part mods to install
 2. Cards   - Chip mods will show up in your Folder Edit with a quantity of `5` for each mod
@@ -68,11 +68,11 @@ When you're done re-binding all of your keys, press your dedicated cancel button
 ![Save changes](https://dl.dropbox.com/s/wkldq2dfk75f3bs/save_settings.png)
 
 # Joining Servers
-From your homepage in overworld, approach the Mr. Prog on your left. This Mr. Prog will open a textbox to let you `CTRL + V` to paste or type in the destination address of the warp tile. The Mr. Prog on the right tells you the health status of the server your warp is connected to. He may tell you that the server is too old or too new to play on and that you'll need to upgrade accordingly. 
+From your homepage in the overworld, approach the Mr. Prog on your left. This Mr. Prog will open a textbox to let you `CTRL + V` to paste or type in the destination address of the warp tile. The Mr. Prog on the right tells you the health status of the server your warp is connected to. He may tell you that the server is too old or too new to play on and that you'll need to upgrade accordingly. 
 
 ![Change destination](https://dl.dropbox.com/s/c9lr16phefprxxs/change_ip.png)
 
-A destination address can be a domain name like `keristero.xyz` or an IP-port pair like ``
+A destination address can be a domain name like `keristero.xyz` or an IP-port pair like `158.101.96.179:3066`
 
 ![Enter destination](https://dl.dropbox.com/s/caqex0712hh63fv/change_ip_ctrl_paste.png)
 
