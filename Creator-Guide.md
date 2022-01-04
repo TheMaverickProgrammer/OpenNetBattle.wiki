@@ -1,16 +1,16 @@
 # Index
-* Command Line
-* Booting Into Battle Only Mode
-* Booting With Chips
-* Scripting Players
-* Scripting Player Forms
-* Scripting Chips
-* Scripting Enemies
-* Scripting Mobs
-* Scripting NCP blocks
-* Scripting custom areas
+* [Command Line](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Creator-Guide#command-line)
+* [Booting Into Battle-Only Mode](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Creator-Guide#booting-into-battle)
+* [Battle-Only Mode With Chips](https://github.com/TheMaverickProgrammer/OpenNetBattle/wiki/Creator-Guide#starting-with-chips)
+* Scripting Players _link coming soon_
+* Scripting Player Forms _link coming soon_
+* Scripting Chips _link coming soon_
+* Scripting Enemies _link coming soon_
+* Scripting Mobs _link coming soon_
+* Scripting NCP blocks _link coming soon_
+* Scripting Custom Areas _link coming soon_
 
-# Command line 
+# Command Line 
 Run `Battlenetwork.exe -h` to see all the available flags for the built-in command-line tool and game.
 ![help](https://dl.dropbox.com/s/t82tfgeclbhfr3b/CLI_1.png)
 
