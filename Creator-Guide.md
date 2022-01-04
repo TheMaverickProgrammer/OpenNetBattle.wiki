@@ -1,3 +1,15 @@
+# Index
+* Command Line
+* Booting Into Battle Only Mode
+* Booting With Chips
+* Scripting Players
+* Scripting Player Forms
+* Scripting Chips
+* Scripting Enemies
+* Scripting Mobs
+* Scripting NCP blocks
+* Scripting custom areas
+
 # Command line 
 Run `Battlenetwork.exe -h` to see all the available flags for the built-in command-line tool and game.
 ![help](https://dl.dropbox.com/s/t82tfgeclbhfr3b/CLI_1.png)
@@ -26,3 +38,5 @@ Use the `--folder=path/to/text/file.txt` flag but change the path to a valid, re
 If you did everything correctly, you will boot into a test battle with plenty of chips to test with!
 
 ![test folder](https://dl.dropbox.com/s/q5x5pvxtumzusc1/tools.png)
+
+Note that the file reader ignores invalid lines so you can be sure whatever you enter will work OK!
