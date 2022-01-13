@@ -16,7 +16,7 @@ The Battle network games are very precise when it comes to their inner-workings.
 
 * ⭐⭐⭐ Mars - Guidance / co-designer... at this point the game is 50% mars' project too!
 * ⭐⭐⚫ Konstinople - [major contributor] Improved, scriptable overworld server complete with integration with the engine. boosted the discord server. Helped undertake and accomplish one of the major refactors required for the engine. Helped with debugging and profiling. Introduced better memory safety. Official maintainer of the [Scriptable OpenNetBattle Server](https://github.com/ArthurCose/Scriptable-OpenNetBattle-Server) and creator of the [OpenNetBattle Liberation Server](https://github.com/ArthurCose/OpenNetBattle-Liberation-Server).
-* ⭐⭐⚫ Pion - Scripting support fixes in C++, lua documentation, title screen
+* ⭐⭐⚫ Pion - Scripting support fixes in C++, title screen, COMPLETE Lua documentation!!
 * ⭐⭐⚫ Claris - Plethora of custom scripted content, C++ fixes, as well as undertaking their own single-player initiative with the engine!
 * ⭐⭐⚫ D3str0y3d255 - Navis galore, edits and maps for central server, made and manages 7 servers (and counting), helped write some guides, recorded overworld creation video, joined in epic co-op streams for entertainment, avid tester of server functionality/ found some bugs in engine, collected tiles and sprites/animated a good amount of backgrounds, scavenger of resources (on and off stream)
 * ⭐⭐⚫ Keristero - EZ Scripts for EZ overworld quest building. Gung-ho community creator. Double boosted discord server
