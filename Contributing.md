@@ -25,8 +25,6 @@ The Battle network games are very precise when it comes to their inner-workings.
 * ⭐⚫⚫ PlayerZero - animated a ton of enemies, navis, and attacks. They contributed to the navi data used for attacks and charging. They have also helped quality test other aspects of the game.
 * DJRezzed - fireburn, elecpulse, falzar, puck hit, wind rack sfx, navi cust sound fx, and in general all missing sfx... Neurolink custom art, custom MIDI files and sound fonts for that authentic retro experience! Provided v2 play guide as pdf. Custom "PET menu" art.
 * kyqurikan - Dedicated server with hefty specs
-* Learn2fly - discord server boost
-* Wheeler - all around cool dog and double boosted discord server
 * Alrysc - Quality Assurance by testing the engine to its extremities via lua scripting. Has found many breaking bugs that helped address and fix the engine's robustness.
 * Shale - Verbose chip descriptions in library idea. Buster Pew SFX rip. Counter star graphic. No support chip icon. Buster chink animation.
 * Dunstan - missing HP glyphs. Confirmed stun times. Confirmed slide + KO behavior. Complete text library of all chips.
