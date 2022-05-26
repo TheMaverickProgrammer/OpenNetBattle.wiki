@@ -14,7 +14,7 @@ Join the developers and content creators on the discord [here](https://discord.g
 # Contributor List
 The Battle network games are very precise when it comes to their inner-workings. The engine saw many deep refactors that left me with sleepless nights but it was worth it. I could not have gotten this far without the help from many contributors ranging from code contributions, art, and general battle network knowledge helping me shape this project up and getting closer to the original goals of an accurate and robust engine.
 
-* ⭐⭐⭐ Mars - Guidance / co-designer... at this point the game is 50% mars' project too!
+* ⭐⭐⭐ Mars - For several initial years of the project, Mars provided valuable insight and proposed designs for how to make the battle system accurate. I could not have gotten started or as far as I did without his crucial help up to v2 release in January 2022. Thank you, Mars for that time you gave me.
 * ⭐⭐⭐ Konstinople - [major contributor] Improved, scriptable overworld server complete with integration with the engine. boosted the discord server. Helped undertake and accomplish one of the major refactors required for the engine. Helped with debugging and profiling. Introduced better memory safety. Official maintainer of the [Scriptable OpenNetBattle Server](https://github.com/ArthurCose/Scriptable-OpenNetBattle-Server) and creator of the [OpenNetBattle Liberation Server](https://github.com/ArthurCose/OpenNetBattle-Liberation-Server).
 * ⭐⭐⭐ Pion - Scripting support fixes in C++, title screen, COMPLETE Lua documentation!!
 * ⭐⭐⭐ Keristero - EZ Scripts for EZ overworld and quest building. Gung-ho community creator. Double boosted discord server. Mod scraping tool for easy navigation of mods available on a website.
