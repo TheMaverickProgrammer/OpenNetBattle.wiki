@@ -22,7 +22,6 @@ The Battle network games are very precise when it comes to their inner-workings.
 * ⭐⭐⚫ D3str0y3d255 - Navis galore, edits and maps for central server, made and manages 7 servers (and counting), helped write some guides, recorded overworld creation video, joined in epic co-op streams for entertainment, avid tester of server functionality/ found some bugs in engine, collected tiles and sprites/animated a good amount of backgrounds, scavenger of resources (on and off stream)
 * ⭐⚫⚫ Weenie - Investigated and delivered security concerns in lua `LOADK` and minizip's file extraction that could be exploited. Helped discuss and implement UTF-8 filepath and string support into the engine
 * ⭐⚫⚫ Pheelbert - godfather project that I forked and he helped me clean up some early code! The tile movement logic is highly borrowed from his designs!
-* ⭐⚫⚫ PlayerZero - animated a ton of enemies, navis, and attacks. They contributed to the navi data used for attacks and charging. They have also helped quality test other aspects of the game.
 * ⭐⚫⚫ DJRezzed - fireburn, elecpulse, falzar, puck hit, wind rack sfx, navi cust sound fx, and in general all missing sfx... Neurolink custom art, custom MIDI files and sound fonts for that authentic retro experience! Provided v2 play guide as pdf. Custom "PET menu" art.
 * ⭐⚫⚫ Alrysc - Quality Assurance by testing the engine to its extremities via lua scripting. Has found many breaking bugs that helped address and fix the engine's robustness.
 
@@ -41,6 +40,7 @@ The Battle network games are very precise when it comes to their inner-workings.
 * jontheburger - battle system emotion window
 * Gemini - manjaro/gcc support + character icon edits
 * Poly - manjaro/clang mingw + client login on manjaro
+* PlayerZero - animated a ton of enemies, navis, and attacks. They contributed to the navi data used for attacks and charging. They have also helped quality test other aspects of the game in earlier versions.
 
 I can't fit everyone who has helped in smaller but important capacities. 
 So to all other contributors, mod content creators, and community members on here, **THANK YOU!**
