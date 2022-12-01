@@ -22,7 +22,7 @@ These top content creators are the reason we have so much cool stuff!
 * Kirbyatina - If there's an authentic chip remake, chances are he made it (and he made a LOT!)
 * loui - If there's an authentic enemy (including full enemy families), chances are he made it (and he made a LOT!)
 * D3str0y3d255 - If there's a playable boss or navi mod, chances are he made it
-* Alrysc - Absolutely pushes ONB scripting to its technical limits making unbelievable custom content (and some authentic remakes)
+* Alrysc - Absolutely pushes ONB scripting to its technical limits making unbelievable custom mods
 * Hooviey - Pumped out a lot of authentic, custom, and Shanghai.EXE mod content!
 * Knight Emporer Forte - Tons of custom chips and a mix of authentic chips from the games!
 
