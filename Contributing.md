@@ -30,7 +30,7 @@ These top content creators are the reason we have so much cool stuff!
 These members helped me with code!
 * Mars - For several initial years of the project, Mars provided valuable insight to make the battle system accurate. I could not have gotten as close to accurate as I did without his crucial help up to v2 release in January 2022. Thank you, Mars for that time you gave me.
 * Pion - A lot of scripting support fixes in C++, title screen, web Lua API documentation!!
-* Keristero - EZ Scripts for EZ overworld and quest building. Gung-ho community creator. Double boosted discord server. Mod scraping tool for easy navigation of mods available on a website. So much content is possible because of Keristero. Thank you!!
+* Keristero - EZ Scripts for EZ overworld and quest building. Gung-ho community creator. Mod scraping tool for easy navigation of mods available on a website. So much content is possible because of Keristero. Thank you!!
 * Weenie - Investigated and delivered security concerns in lua `LOADK` and minizip's file extraction that could be exploited. Helped discuss and implement UTF-8 filepath and string support into the engine
 * Konstinople - Improved my server by designing his own scriptable overworld server complete with integration with my existing engine. Helped me undertake one of the many major refactors required for the engine. Helped with debugging as well. Thank you.
 * Alrysc - Quality Assurance by testing the engine to its limits via EXTREME lua scripting. He has found many breaking bugs that helped address and fix the engine's robustness.
@@ -47,6 +47,7 @@ These members made our community discord GREAT!
 * Kirbyatina
 * Knight Emperor Forte
 * Quetzen
+* Keristero
 
 ### And A Special Thanks To: ###
 * Claris
