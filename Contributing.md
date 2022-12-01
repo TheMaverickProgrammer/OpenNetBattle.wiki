@@ -14,10 +14,10 @@ Join the developers and content creators on the discord [here](https://discord.g
 # Contributor List
 The Battle network games are very precise when it comes to their inner-workings. The engine saw many deep refactors that left me with sleepless nights but it was worth it. I could not have gotten this far without the help from many contributors ranging from code contributions, art, and general battle network knowledge helping me shape this project up and getting closer to the original goals of an accurate and robust engine.
 
-## Project Godfather ##
+### Project Godfather ###
 * Pheelbert - His SFML battle network project started it all. I forked it and he helped me clean up some early code! The tile movement logic is highly borrowed from his designs! The engine has become almost entirely unrecognizable from its origins. If it wasn't for him, this project might not even exist today. Call it the butter-fly effect. 🦋
 
-## Content Creator Kings ##
+### Content Creator Kings ###
 These top content creators are the reason we have so much cool stuff!
 * Kirbyatina - If there's an authentic chip remake, chances are he made it (and he made a LOT!)
 * loui - If there's an authentic enemy (including full enemy families), chances are he made it (and he made a LOT!)
@@ -26,7 +26,7 @@ These top content creators are the reason we have so much cool stuff!
 * Hooviey - Pumped out a lot of authentic, custom, and Shanghai.EXE mod content!
 * Knight Emporer Forte - Tons of custom chips and a mix of authentic chips from the games!
 
-## Programming Wizards ##
+### Tech Wizards ###
 These members helped me with code!
 * Mars - For several initial years of the project, Mars provided valuable insight to make the battle system accurate. I could not have gotten as close to accurate as I did without his crucial help up to v2 release in January 2022. Thank you, Mars for that time you gave me.
 * Pion - A lot of scripting support fixes in C++, title screen, web Lua API documentation!!
@@ -35,21 +35,21 @@ These members helped me with code!
 * Konstinople - Improved my server by designing his own scriptable overworld server complete with integration with my existing engine. Helped me undertake one of the many major refactors required for the engine. Helped with debugging as well. Thank you.
 * Alrysc - Quality Assurance by testing the engine to its limits via EXTREME lua scripting. He has found many breaking bugs that helped address and fix the engine's robustness.
 
-## Notable Community Mentions ##
+### Notable Community Mentions ###
 These members stand out above the rest!
 * Claris - Early project contributor who wrote many of the first mods and helped with a few C++ bug fixes
 * DJRezzed - Almost all sfx and sound provided by DJ
 * D3str0y3d255 - Owner of 7 servers (and counting). ONB Discord Community Admin & Rep.
 * Kyqurikan - Discord booster and local server specs expert
 
-## Discord Boosters ##
+### Discord Boosters ###
 These members made our community discord GREAT!
 * Augatillo
 * Kirbyatina
 * Knight Emperor Forte
 * Quetzen
 
-## Special Thanks Too ##
+### And A Special Thanks To: ###
 Shale
 Dunstant
 Mint
