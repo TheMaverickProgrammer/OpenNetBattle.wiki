@@ -39,6 +39,9 @@ These members helped me with code!
 These members stand out above the rest!
 * DJRezzed - Almost all sfx and sound provided by DJ
 * D3str0y3d255 - Owner of 7 servers (and counting). ONB Discord Community Admin & Rep.
+* Caos - Discord Moderator
+* Kirbyatina - Discord Moderator
+* Kuri - Discord Moderator
 * Kyqurikan - Discord booster and local server specs expert
 
 ### Discord Boosters ###
