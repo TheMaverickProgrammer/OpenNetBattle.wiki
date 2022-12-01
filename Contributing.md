@@ -37,7 +37,6 @@ These members helped me with code!
 
 ### Notable Community Mentions ###
 These members stand out above the rest!
-* Claris - Early project contributor who wrote many of the first mods and helped with a few C++ bug fixes
 * DJRezzed - Almost all sfx and sound provided by DJ
 * D3str0y3d255 - Owner of 7 servers (and counting). ONB Discord Community Admin & Rep.
 * Kyqurikan - Discord booster and local server specs expert
@@ -50,21 +49,22 @@ These members made our community discord GREAT!
 * Quetzen
 
 ### And A Special Thanks To: ###
-Shale
-Dunstant
-Mint
-Gray Nine
-Zeek
-Salad
-CosmicNobab
-OuroYisus
-FrozenLake
-Kuri
-jontheburger
-Gemini
-Poly
-Yaz_
-BlaXun
+* Claris
+* Shale
+* Dunstant
+* Mint
+* Gray Nine
+* Zeek
+* Salad
+* CosmicNobab
+* OuroYisus
+* FrozenLake
+* Kuri
+* jontheburger
+* Gemini
+* Poly
+* Yaz_
+* BlaXun
 
 I can't fit everyone who has helped in smaller but important capacities. 
 So to all other contributors, mod content creators, and community members on here, **THANK YOU!**
