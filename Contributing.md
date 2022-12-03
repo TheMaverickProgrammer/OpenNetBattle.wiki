@@ -37,7 +37,7 @@ These members helped me with code!
 
 ### Notable Community Mentions ###
 These members stand out above the rest!
-* DJRezzed - Almost all sfx and sound provided by DJ
+* DJRezzed - Almost all sfx and sound provided by DJ. PET menu sprites and custom menu sprites.
 * D3str0y3d255 - Owner of 7 servers (and counting). ONB Discord Community Admin & Rep.
 * Caos - Discord Moderator
 * Kirbyatina - Discord Moderator
