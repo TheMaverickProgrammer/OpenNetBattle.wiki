@@ -24,7 +24,7 @@ These top content creators are the reason we have so much cool stuff!
 * D3str0y3d255 - If there's a playable boss or navi mod, chances are he made it
 * Alrysc - Absolutely pushes ONB scripting to its technical limits making unbelievable custom mods
 * Hooviey - Pumped out a lot of authentic, custom, and Shanghai.EXE mod content!
-* Knight Emporer Forte - Tons of custom chips and a mix of authentic chips from the games!
+* Rune - Made a lot of official BN3 and BN6 chips and enemies!
 
 ### Tech Wizards ###
 These members helped me with code!
@@ -69,6 +69,9 @@ These members made our community discord GREAT!
 * Poly
 * Yaz_
 * BlaXun
+* SusThor
+* SCA
+* Beaned
 
 I can't fit everyone who has helped in smaller but important capacities. 
 So to all other contributors, mod content creators, and community members on here, **THANK YOU!**
