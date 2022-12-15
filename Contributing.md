@@ -43,6 +43,7 @@ These members stand out above the rest!
 * Kirbyatina - Discord Moderator
 * Kuri - Discord Moderator
 * Kyqurikan - Discord booster and local server specs expert
+* FrozenLake - chronological documentation of many mechanics throughout the series
 
 ### Discord Boosters ###
 These members made our community discord GREAT!
@@ -62,7 +63,6 @@ These members made our community discord GREAT!
 * Salad
 * CosmicNobab
 * OuroYisus
-* FrozenLake
 * Kuri
 * jontheburger
 * Gemini
