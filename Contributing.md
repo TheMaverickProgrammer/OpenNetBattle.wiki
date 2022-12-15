@@ -15,7 +15,7 @@ Join the developers and content creators on the discord [here](https://discord.g
 The Battle network games are very precise when it comes to their inner-workings. The engine saw many deep refactors that left me with sleepless nights but it was worth it. I could not have gotten this far without the help from many contributors ranging from code contributions, art, and general battle network knowledge helping me shape this project up and getting closer to the original goals of an accurate and robust engine.
 
 ### Project Godfather ###
-* Pheelbert - His SFML battle network project started it all. I forked it and he helped me clean up some early code! The tile movement logic is highly borrowed from his designs! The engine has become almost entirely unrecognizable from its origins. If it wasn't for him, this project might not even exist today. Call it the butter-fly effect. 🦋
+* [Pheelbert](https://github.com/Pheelbert/battlenetwork) - His SFML battle network project started it all. I forked it and he helped me clean up some early code! The tile movement logic is highly borrowed from his designs! The engine has become almost entirely unrecognizable from its origins. If it wasn't for him, this project might not even exist today. Call it the butter-fly effect. 🦋
 
 ### Content Creator Kings ###
 These top content creators are the reason we have so much cool stuff!
