@@ -43,7 +43,6 @@ These members stand out above the rest!
 * Caos - Discord Moderator
 * Kirbyatina - Discord Moderator
 * Kuri - Discord Moderator
-* Kyqurikan - Discord booster and local server specs expert
 * FrozenLake - chronological documentation of many mechanics throughout the series
 
 ### Discord Boosters ###
